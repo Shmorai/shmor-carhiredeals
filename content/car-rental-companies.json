@@ -32,11 +32,11 @@
   "sections": [
     {
       "h2": "Who owns which brand?",
-      "html": "<ul><li><strong>Enterprise Mobility</strong>: Enterprise, National and Alamo.</li><li><strong>Avis Budget Group</strong>: Avis and Budget (and Zipcar car sharing).</li><li><strong>Hertz</strong>: Hertz, Dollar and Thrifty.</li><li><strong>Sixt SE</strong>: SIXT, a German company with a large European network and a growing presence in the US.</li><li><strong>Europcar Mobility Group</strong>: Europcar, plus low-cost brands in Europe.</li></ul><p>In some countries brands are run by local franchise partners, so service and policies can differ from country to country.</p>"
+      "html": "<ul><li><strong>Enterprise Mobility</strong>: Enterprise, National and Alamo.</li><li><strong>Avis Budget Group</strong>: Avis and Budget (and Zipcar car sharing).</li><li><strong>Hertz</strong>: Hertz, Dollar and Thrifty.</li><li><strong>Sixt SE</strong>: SIXT, a German company with a large European network and a growing presence in the US.</li><li><strong>Green Motion</strong>: a UK-based car and van rental brand (head office in Bedfordshire) whose branches are run by local franchisees in many countries.</li><li><strong>Europcar Mobility Group</strong>: Europcar, plus low-cost brands in Europe.</li></ul><p>In some countries brands are run by local franchise partners, so service and policies can differ from country to country.</p>"
     },
     {
       "h2": "Brand or broker?",
-      "html": "<p>Booking <strong>direct with a brand</strong> makes it easy to use loyalty programmes and deal with one company if plans change. <strong>Brokers</strong> such as Rentalcars.com or Discover Cars compare many suppliers at once, including local firms, and sometimes find lower prices. With a broker, your contract is still with the rental company at the desk, so read both sets of terms.</p>\n<p>Brokers such as [[link:cj7466061-home|Carla]] compare major brands including Hertz, Avis and Sixt alongside local companies.</p>"
+      "html": "<p>Booking <strong>direct with a brand</strong> makes it easy to use loyalty programmes and deal with one company if plans change. <strong>Brokers</strong> such as Rentalcars.com or Discover Cars compare many suppliers at once, including local firms, and sometimes find lower prices. With a broker, your contract is still with the rental company at the desk, so read both sets of terms.</p>\n<p>Brokers such as [[link:cj7466061-home|Carla]] compare major brands including Hertz, Avis and Sixt alongside local companies.</p>\n<p>Brand loyalty schemes can be worth joining before you book direct. For example, [[link:rk44683-drivegreen|Green Motion's Drive Green rewards]] is free and gives 10% off direct bookings, rising to 15% at VIP level after five rentals, plus 25% off extras.</p>\n[[banner:rk44683-b-728|rk44683-b-300]]"
     }
   ],
   "faqs": [
@@ -67,5 +67,9 @@
     "national",
     "thrifty",
     "dollar"
-  ]
+  ],
+  "partners": [
+    "rk44683-drivegreen"
+  ],
+  "partnersTitle": "Rental brand rewards"
 }
