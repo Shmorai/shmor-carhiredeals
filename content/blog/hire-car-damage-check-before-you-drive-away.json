@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "slug": "blog/hire-car-damage-check-before-you-drive-away",
+  "type": "post",
+  "title": "Hire Car Damage Check: What to Do Before You Drive",
+  "description": "Hire car damage check: what GOV.UK advises before you drive away, from photos and the inspection form to excess, deposits and dispute services.",
+  "h1": "Hire car damage check: what to do before you drive away",
+  "eyebrow": "Collecting your car · Protect yourself",
+  "intro": "Damage charges are one of the biggest sources of car hire complaints, according to GOV.UK's consumer guidance. A few minutes at the collection desk can save you a long argument later. This guide summarises that advice, as of December 2026, with practical steps for the day you collect and return the car.",
+  "keywords": [
+    "hire car damage check",
+    "car hire damage inspection",
+    "rental car damage photos",
+    "car hire damage claim",
+    "pre-rental inspection form",
+    "car rental scratches dispute",
+    "hire car excess deposit",
+    "car rental damage charge dispute",
+    "car hire complaints uk",
+    "check hire car before driving"
+  ],
+  "cardText": "How to inspect, photograph and record your hire car so you are not charged for damage you did not cause.",
+  "sections": [
+    {
+      "h2": "Know your excess and deposit before you book",
+      "html": "<p>GOV.UK explains two terms to check when you book. The <strong>excess</strong> is the most you will have to pay if the car is damaged. The <strong>deposit</strong> is an amount the company holds on your credit card to show you can cover the excess; the money is ring-fenced, so you cannot spend it while the hold is in place. Cheaper deals often come with a much larger excess and deposit, so a slightly dearer deal may leave you better off.</p><p>Our guide to <a href=\"/blog/car-hire-excess-collision-damage-waiver-explained/\">car hire excess and CDW</a> explains the cover in more detail, and you can <a href=\"/compare/\">compare car hire deals</a> to check these terms side by side.</p>"
+    },
+    {
+      "h2": "Inspect the car before you leave the car park",
+      "html": "<p>GOV.UK's advice for collection day:</p><ul><li>allow enough time to check for dents, scratches and other defects;</li><li><strong>take photos or video</strong> of the car's condition;</li><li>report every defect, however minor, immediately while you are still on the company's premises;</li><li>make sure all defects are recorded on the pre-rental inspection form, that the company has <strong>signed it as well as you</strong>, and keep your own copy.</li></ul><p>Check the roof, wheels and tyres, windscreen and bumpers, plus inside the car. Take a wide shot of each side and close-ups of every mark, with the date and time visible on your phone. If it is dark or the car is dirty, say so and ask for a different car or a recorded note.</p>"
+    },
+    {
+      "h2": "Pressure to buy extra insurance",
+      "html": "<p>GOV.UK says that if you feel pressured into insurance you do not want, consider walking away and hiring from another provider. If you cannot, pay so you get the car you booked, write on the contract that you object to the charge and reserve the right to complain and seek a refund, and use a credit card if possible so you can claim from your card provider later. Ask for the staff member's name and complain to head office straight away.</p><p>The same page notes that collision damage waiver often excludes items such as tyres and glass, and that independent excess insurance means the company may still take a deposit and deduct repair costs, which you then claim back from your insurer. See <a href=\"/car-hire-excess-insurance/\">car hire excess insurance</a> for how that works. If you want to compare providers, try [[link:cj7466061-home|Carla Car Rental's comparison]].</p>"
+    },
+    {
+      "h2": "Keep your paperwork",
+      "html": "<p>GOV.UK suggests keeping your booking confirmation, your copy of the signed inspection form, your photos or video, the signed contract (including any written objection to charges), and your receipts and credit card statements. Also take photos when you return the car, ideally with a member of staff present, and keep the final paperwork.</p>"
+    },
+    {
+      "h2": "If you are charged for damage afterwards",
+      "html": "<p>GOV.UK's steps: follow up with the rental company, and if you dispute a damage charge ask for evidence of the damage and an invoice for the repair. If you have independent insurance, claim from your insurer. If you paid by credit card, you may be able to claim from your card provider under section 75 of the Consumer Credit Act. For disputes there is the BVRLA Conciliation Service (rentals within the UK), the European Car Rental Conciliation Service (cross-border disputes within the EU), and the ABTA scheme if you booked through an ABTA member agent. Ready to book? [[button:cj7819955-home|Compare car hire]]</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I take photos of a hire car before driving away?",
+      "a": "Yes. GOV.UK advises taking photos or video of the car's condition, reporting every defect before you leave and making sure it is recorded on the pre-rental inspection form that both you and the company sign."
+    },
+    {
+      "q": "What if the rental company claims damage I did not cause?",
+      "a": "Ask for evidence of the damage and an invoice for the repair, and use your photos and inspection form. You can then claim from independent insurance or your credit card provider, or use a dispute service such as the BVRLA Conciliation Service."
+    },
+    {
+      "q": "What is the difference between the excess and the deposit?",
+      "a": "GOV.UK says the excess is the most you pay if the car is damaged, and the deposit is the amount the company holds on your credit card to show you can cover it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Renting a car: what to watch out for",
+      "url": "https://www.gov.uk/government/publications/renting-a-car-advice-for-consumers/hiring-a-car-what-to-watch-out-for"
+    }
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/ATW_Car_Rental_Center.jpg/1920px-ATW_Car_Rental_Center.jpg",
+    "alt": "A car rental centre building at a regional airport",
+    "credit": "KDTW Flyer / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:ATW_Car_Rental_Center.jpg"
+  },
+  "related": []
+}
